@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "Verplaatsen op dezelfde schijf, verwijderen vanuit de app, voorbeelden van oude video- en geluidsbestanden, automatisch bijwerken.",
-  "pub_date": "2026-12-16T09:05:00Z",
+  "version": "1.0.0",
+  "notes": "Licentie, Over OneCopy met zoeken naar updates, originelen verwijderen na controle, kruisje vraagt eerst, lichter voor de computer, snelle miniaturen, 8 talen, scan-effect.",
+  "pub_date": "2026-12-19T20:15:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd2RKdjhFMEdmRXMrQkxHOWQySlFCY3Z1a3p5RFhOSFF4SkV0b2VYNEo2N3VqRUtudjZzcFBsTXIzUktQeVpsZjlWZEE0ZEExbUtVT0YwSjBRSUNyekFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExNzYzCWZpbGU6T25lQ29weV8wLjkuMF94NjQtc2V0dXAuZXhlCkNFa1ZDT2E1ZytieVl6SVJSNFBOcnhSVXRzQ3htNnlHS0NRd3kwNWpoVm1UaVZsZDBPcTBwc2tPN2hMN290QURuQi9WWVM2aTRRYmZWMDdDRkJuOENRPT0K",
-      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd1NQeDlTYnJVVzAzR2VOa0NXM0twSjRrK2N5cjQ3SDlJWFMxTDVZOXh6U0hZY1Z2bEQ4YVFuekFaVlRlYnlDSlA5U0JEZ01ZdEN0VTdNYVc1ZnpCZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzExMTczCWZpbGU6T25lQ29weV8xLjAuMF94NjQtc2V0dXAuZXhlCm9PMExtdFNraytnRks4WSsrVk1CWDFZVlcvYVpqdWNzUGVoMk11SUpJR2lzeEljQ0RBVjVhT3NnSVY3ZXF0enFiMVhWTFMxNmhKNGNJTi9NSXJVNEJnPT0K",
+      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_1.0.0_x64-setup.exe"
     }
   }
 }
