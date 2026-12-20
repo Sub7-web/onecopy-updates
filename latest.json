@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "notes": "Zelf kiezen welke soorten bestanden, zes hoofdmappen per soort, oud archief als bron, mapdatums nakijken en herstellen (met terugdraaien), overzicht per bron, foto's groter bekijken met zoomen en pijltjes, schijf herkend bij andere letter, extra veiligheid bij verwijderen en bij twee vensters tegelijk.",
-  "pub_date": "2026-12-20T16:21:47Z",
+  "version": "1.1.1",
+  "notes": "Nieuwe knop: alle overbodige kopieën in één keer verwijderen (per groep blijft het gekozen exemplaar staan, met controle per bestand). Het scan-effect loopt nu ook bij video's door, en onder het percentage staat van welke stap het is.",
+  "pub_date": "2026-12-20T18:09:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd1dPL2lJMFRWaEJEVTZVS0U3NVd0WEVzajJ2OWNxRDgyNG9Yd0NsWlk1T0I1REw3K2ozK3RzR2dRUWc4cGdtcHJHWHd4QjIyV2xoNVlzNXEzVmZZZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc3NTg4CWZpbGU6T25lQ29weV8xLjEuMF94NjQtc2V0dXAuZXhlCkRLUHZBOXRSZUp0Z3c2YXpZSEZmRnFEMkEzbUozTVFHWUVPcjNnTjlSWXI4dkpxNUhqMVV0MEZ6dy8xRCt6OWJ3eUJWTzZNeEtrOEpiR1B2dXkvNkJnPT0K",
-      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_1.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd1V0aDZ2bnpWaVFuQU1taXRqc0xldGhrNXZuK0JOWjRmdUtRSDRaQ2hWdi9DYndoRHJyNFdjOG0zNWhjdU1iY2hNcmRmeUFMOUdQWWMxR0xUeHR0RVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg5NTExCWZpbGU6T25lQ29weV8xLjEuMV94NjQtc2V0dXAuZXhlCjloVzRHb2cxdWRGVjIwL0ZWRllmM0YrYjlVVkp5dGNEVDBKSEhIZ2lZRC9iaURNMGVZWDU3K3Q2akNRNDNCdVNGaExyeGhsUUtvVUdrRWZoVnRmbUJnPT0K",
+      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_1.1.1_x64-setup.exe"
     }
   }
 }
