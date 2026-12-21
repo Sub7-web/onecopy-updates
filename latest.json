@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "Nieuwe knop: alle overbodige kopieën in één keer verwijderen (per groep blijft het gekozen exemplaar staan, met controle per bestand). Het scan-effect loopt nu ook bij video's door, en onder het percentage staat van welke stap het is.",
-  "pub_date": "2026-12-20T18:09:28Z",
+  "version": "1.2.0",
+  "notes": "Nieuwe tab \"Namen en mappen\": foto's en video's op elke schijf of map krijgen de opnamedatum als naam en gaan per maand in een map. Muziek per artiest en album, een eigen hoofdmap Films, en het bestaande archief kan muziek en films opnieuw indelen. Stap 2 scrolt mee en het scan-effect is vlotter en lichter.",
+  "pub_date": "2026-12-21T00:37:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd1V0aDZ2bnpWaVFuQU1taXRqc0xldGhrNXZuK0JOWjRmdUtRSDRaQ2hWdi9DYndoRHJyNFdjOG0zNWhjdU1iY2hNcmRmeUFMOUdQWWMxR0xUeHR0RVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg5NTExCWZpbGU6T25lQ29weV8xLjEuMV94NjQtc2V0dXAuZXhlCjloVzRHb2cxdWRGVjIwL0ZWRllmM0YrYjlVVkp5dGNEVDBKSEhIZ2lZRC9iaURNMGVZWDU3K3Q2akNRNDNCdVNGaExyeGhsUUtvVUdrRWZoVnRmbUJnPT0K",
-      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVULzhuV2JYK1Jjd1JzdC9jU3gycjEwREhOYjllZ1J2T1lQSWRjQWVvb21FSDZqaVA0ODRyMDRFd2QzZEZVL1NIRllHWGZWZ21UN2NZQUxaUmd5dHUvK29FQ0w4ckU2UHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODExODUzCWZpbGU6T25lQ29weV8xLjIuMF94NjQtc2V0dXAuZXhlCmJqbmZHNnVwRUdFZGJ2d0RxNFlNMEtsNHBSVzJQMkUyVmpONHgxeDhsSnVnSXRMZzJBUzBMbnBXMm9HWEUvaGViYzJIV0J5ekFGMWpxK3hsVDYzQ0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Sub7-web/onecopy-updates/main/OneCopy_1.2.0_x64-setup.exe"
     }
   }
 }
